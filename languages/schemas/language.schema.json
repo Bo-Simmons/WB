@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Holistic Language Model Schema (Starter)",
+  "type": "object",
+  "required": [
+    "metadata",
+    "phonology",
+    "morphology",
+    "syntax",
+    "semantics_pragmatics",
+    "sociolinguistics",
+    "diachrony",
+    "translation"
+  ],
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "required": ["id", "name", "stage", "status", "version"],
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "stage": { "type": "string" },
+        "status": { "type": "string" },
+        "version": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "orthography": { "type": "object" },
+    "phonology": {
+      "type": "object",
+      "required": ["inventory", "prosody", "phonotactics", "alternations"],
+      "properties": {
+        "inventory": { "type": "object" },
+        "feature_definitions": { "type": ["array", "object"] },
+        "allophones": { "type": "array" },
+        "prosody": { "type": "object" },
+        "phonotactics": { "type": "object" },
+        "alternations": { "type": "object" }
+      },
+      "additionalProperties": true
+    },
+    "morphology": {
+      "type": "object",
+      "required": ["features", "categories", "inflection", "derivation", "constructions", "irregularities"],
+      "properties": {
+        "features": { "type": "array" },
+        "categories": { "type": "object" },
+        "inflection": { "type": "object" },
+        "derivation": { "type": "object" },
+        "constructions": { "type": "object" },
+        "irregularities": { "type": "object" }
+      },
+      "additionalProperties": true
+    },
+    "syntax": {
+      "type": "object",
+      "required": ["constituent_order", "argument_structure", "clause_types", "subordination", "information_structure"],
+      "properties": {
+        "constituent_order": { "type": "object" },
+        "argument_structure": { "type": "object" },
+        "clause_types": { "type": "object" },
+        "subordination": { "type": "object" },
+        "information_structure": { "type": "object" }
+      },
+      "additionalProperties": true
+    },
+    "semantics_pragmatics": { "type": "object" },
+    "sociolinguistics": { "type": "object" },
+    "diachrony": { "type": "object" },
+    "translation": {
+      "type": "object",
+      "required": ["default_register_id", "unknown_word_strategy", "notes"],
+      "properties": {
+        "default_register_id": { "type": "string" },
+        "unknown_word_strategy": { "type": "string" },
+        "notes": { "type": ["string", "array"] }
+      },
+      "additionalProperties": true
+    },
+    "references": { "type": "object" },
+    "notes": { "type": ["string", "array"] },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "extensions": { "type": "object" }
+  },
+  "additionalProperties": true
+}
