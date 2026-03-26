@@ -1,0 +1,589 @@
+{
+  "metadata": {
+    "id": "lang_template",
+    "name": "Template Language",
+    "family": "Template Family",
+    "stage": "template_stage",
+    "parent_language_id": "lang_parent_template",
+    "default_register_id": "reg_default",
+    "canonical_wordform_representation": "phonemic",
+    "status": "template",
+    "version": "0.1.0",
+    "author": "TEMPLATE_AUTHOR",
+    "last_updated": "2026-03-26",
+    "data_completeness": "starter_scaffold",
+    "notes": [
+      "Placeholder scaffold for repository initialization."
+    ],
+    "tags": [
+      "template",
+      "starter"
+    ],
+    "extensions": {}
+  },
+  "orthography": {
+    "writing_systems": [
+      {
+        "id": "ws_latin_template",
+        "name": "Template Latin Orthography",
+        "status": "working"
+      }
+    ],
+    "romanization": {
+      "system_name": "template_romanization",
+      "notes": "Placeholder mapping; revise per language stage."
+    },
+    "grapheme_to_phoneme_notes": [
+      "Keep correspondences explicit and stable for generation tooling."
+    ],
+    "spelling_conventions": [
+      "Mark morphophonemic alternations via canonical lemma spelling rules when needed."
+    ],
+    "notes": [],
+    "tags": ["orthography"],
+    "extensions": {}
+  },
+  "phonology": {
+    "inventory": {
+      "consonants": [
+        {
+          "id": "ph_c_t",
+          "symbol": "t",
+          "type": "consonant",
+          "features": ["alveolar", "stop", "voiceless"],
+          "notes": "Illustrative only"
+        }
+      ],
+      "vowels": [
+        {
+          "id": "ph_v_a",
+          "symbol": "a",
+          "type": "vowel",
+          "features": ["open", "front", "unrounded"],
+          "notes": "Illustrative only"
+        }
+      ],
+      "suprasegmentals": [
+        {
+          "id": "ph_supr_stress",
+          "symbol": "ˈ",
+          "type": "stress_marker",
+          "features": ["primary_stress"],
+          "notes": "Prosodic placeholder"
+        }
+      ]
+    },
+    "feature_definitions": [
+      {
+        "id": "feat_ph_voice",
+        "name": "voice",
+        "values": ["voiced", "voiceless"],
+        "notes": "Phonological feature inventory placeholder"
+      }
+    ],
+    "allophones": [
+      {
+        "phoneme_id": "ph_c_t",
+        "surface_variants": [
+          {
+            "symbol": "t̪",
+            "environment": "before front vowels",
+            "notes": "Template allophony"
+          }
+        ]
+      }
+    ],
+    "prosody": {
+      "stress_system": {
+        "type": "weight_sensitive_placeholder",
+        "default_pattern": "penultimate",
+        "notes": "Template only"
+      },
+      "tone_system": {
+        "has_tone": true,
+        "tone_inventory": ["H", "L", "floating_H"],
+        "notes": "Supports floating tone modeling"
+      },
+      "intonation": {
+        "declarative": "final_fall_placeholder",
+        "polar_question": "final_rise_placeholder"
+      },
+      "prosodic_domains": ["syllable", "foot", "prosodic_word", "phrase"]
+    },
+    "phonotactics": {
+      "syllable_templates": ["(C)V(C)", "CCV"],
+      "onset_constraints": ["No *ŋ word-initially (placeholder)."],
+      "coda_constraints": ["No complex codas in default register (placeholder)."],
+      "cluster_constraints": [
+        {
+          "id": "clu_placeholder_1",
+          "pattern": "stop+liquid",
+          "status": "allowed"
+        }
+      ],
+      "vowel_sequence_constraints": ["Hiatus resolution required in fast speech (placeholder)."],
+      "morphophonotactic_notes": ["Affix boundaries may relax onset constraints in marked morphology."]
+    },
+    "alternations": {
+      "morphophonemic_alternations": [
+        {
+          "id": "alt_mp_001",
+          "rule": "a -> e / _i",
+          "condition": "suffix with high front vowel",
+          "notes": "Placeholder alternation"
+        }
+      ],
+      "sandhi_rules": [
+        {
+          "id": "sandhi_001",
+          "rule": "word-final n assimilates to following place",
+          "domain": "phonological_phrase"
+        }
+      ],
+      "mutation_systems": [
+        {
+          "id": "mut_001",
+          "trigger": "possessive particle",
+          "effect": "initial consonant lenition",
+          "notes": "Template mutation system"
+        }
+      ],
+      "ablaut_patterns": [
+        {
+          "id": "ablaut_001",
+          "base": "a",
+          "alternant": "i",
+          "function": "aspectual contrast placeholder"
+        }
+      ],
+      "tone_alternations": [
+        {
+          "id": "tone_alt_001",
+          "trigger": "focused constituent",
+          "effect": "floating_H docking",
+          "notes": "Supports non-segmental morphology"
+        }
+      ]
+    },
+    "notes": [],
+    "tags": ["phonology", "starter"],
+    "extensions": {}
+  },
+  "morphology": {
+    "features": [
+      {
+        "id": "feat_number",
+        "name": "number",
+        "domain": "nominal",
+        "values": ["sg", "pl"],
+        "notes": "Placeholder feature"
+      },
+      {
+        "id": "feat_person",
+        "name": "person",
+        "domain": "agreement",
+        "values": ["1", "2", "3"],
+        "notes": "Placeholder feature"
+      },
+      {
+        "id": "feat_tense",
+        "name": "tense",
+        "domain": "verbal",
+        "values": ["nonpast", "past"],
+        "notes": "Placeholder feature"
+      },
+      {
+        "id": "feat_aspect",
+        "name": "aspect",
+        "domain": "verbal",
+        "values": ["imperfective", "perfective"],
+        "notes": "Placeholder feature"
+      }
+    ],
+    "categories": {
+      "parts_of_speech": ["noun", "verb", "adjective", "particle", "clitic"],
+      "lexical_classes": [
+        {"id": "lexclass_n_common", "description": "Common noun class placeholder"},
+        {"id": "lexclass_v_event", "description": "Eventive verb class placeholder"},
+        {"id": "lexclass_bound_form", "description": "Class not cleanly mapping to traditional POS"}
+      ],
+      "grammatical_categories": ["case", "voice", "valency", "evidentiality", "switch_reference"]
+    },
+    "inflection": {
+      "feature_systems": [
+        {
+          "id": "fs_nominal_basic",
+          "features": ["feat_number"]
+        },
+        {
+          "id": "fs_verbal_core",
+          "features": ["feat_person", "feat_tense", "feat_aspect"]
+        }
+      ],
+      "inflection_classes": [
+        {
+          "id": "infl_n_placeholder",
+          "applies_to": ["noun"],
+          "required_lexical_properties": {"lexical_class_id": "lexclass_n_common"},
+          "slots": ["number"],
+          "realization_rules": [
+            {
+              "slot": "number",
+              "strategy": "suffix",
+              "form": "-ri",
+              "conditions": {"feat_number": "pl"},
+              "notes": "Template noun plural marker"
+            }
+          ],
+          "notes": "Illustrative nominal class"
+        },
+        {
+          "id": "infl_v_placeholder",
+          "applies_to": ["verb"],
+          "required_lexical_properties": {"lexical_class_id": "lexclass_v_event"},
+          "slots": ["tense_aspect", "agreement"],
+          "realization_rules": [
+            {
+              "slot": "tense_aspect",
+              "strategy": "prefix",
+              "form": "ka-",
+              "conditions": {"feat_tense": "past", "feat_aspect": "perfective"},
+              "notes": "Template TAM exponent"
+            },
+            {
+              "slot": "agreement",
+              "strategy": "suffix",
+              "form": "-m",
+              "conditions": {"feat_person": "1"},
+              "notes": "Template person agreement"
+            }
+          ],
+          "notes": "Illustrative verbal class"
+        }
+      ],
+      "agreement_systems": [
+        {
+          "id": "agr_split_placeholder",
+          "type": "split_alignment_placeholder",
+          "conditioning": "aspect_sensitive",
+          "notes": "Room for split ergative/active-stative patterns"
+        },
+        {
+          "id": "agr_inverse_placeholder",
+          "type": "direct_inverse_placeholder",
+          "conditioning": "person_hierarchy",
+          "notes": "Inverse/direct support"
+        }
+      ],
+      "realization_strategies": ["prefixation", "suffixation", "templatic_mapping", "tone_overlay", "mutation"],
+      "slot_ordering": [
+        {"id": "slot_order_verb", "sequence": ["incorporation", "tam", "agreement", "evidential"]}
+      ],
+      "syncretism": [
+        {
+          "id": "sync_001",
+          "description": "1PL and 2PL share marker in formal register (placeholder)",
+          "domain": "agreement"
+        }
+      ],
+      "blocking_conditions": [
+        {
+          "id": "block_001",
+          "condition": "lexeme has frozen form",
+          "effect": "skip regular inflection rule"
+        }
+      ]
+    },
+    "derivation": {
+      "derivational_processes": [
+        {
+          "id": "drv_001",
+          "input_categories": ["verb"],
+          "output_category": "noun",
+          "strategy": "suffix",
+          "marker": "-ta",
+          "productivity": "semi_productive",
+          "notes": "Template nominalization"
+        }
+      ],
+      "compounding_rules": [
+        {
+          "id": "cmp_001",
+          "pattern": "N+V",
+          "head_direction": "right",
+          "notes": "Compound lexicalization tracked in lexicon.csv"
+        }
+      ],
+      "valency_operations": [
+        {
+          "id": "val_001",
+          "operation": "causative",
+          "strategy": "prefix",
+          "marker": "ha-"
+        }
+      ]
+    },
+    "constructions": {
+      "morphological_constructions": [
+        {"id": "mc_001", "name": "evidential enclitic chain", "notes": "Placeholder"}
+      ],
+      "templatic_patterns": [
+        {"id": "tpl_001", "template": "CVCVC", "domain": "verb_root_expansion"}
+      ],
+      "nonconcatenative_patterns": [
+        {"id": "nc_001", "type": "vowel_melody_overlay", "notes": "Placeholder nonconcatenative process"}
+      ],
+      "incorporation_patterns": [
+        {"id": "inc_001", "type": "noun_incorporation", "constraints": "object only in narrative register"}
+      ]
+    },
+    "irregularities": {
+      "lexeme_overrides": [
+        {
+          "lexeme_id": "lex_template_002",
+          "target": "slot=tense_aspect",
+          "environment": "feat_tense=past & feat_aspect=perfective",
+          "override_strategy": "suppletive_stem",
+          "form": "vor-",
+          "notes": "Overrides default TAM realization for one lexeme"
+        }
+      ],
+      "suppletion": [
+        {
+          "lexeme_id": "lex_template_002",
+          "condition": "irrealis_polarity",
+          "suppletive_form": "tem-",
+          "notes": "Placeholder suppletion"
+        }
+      ],
+      "defective_paradigms": [
+        {
+          "lexeme_id": "lex_template_001",
+          "missing_cells": ["number=pl in ritual register"],
+          "notes": "Defective behavior example"
+        }
+      ],
+      "frozen_forms": [
+        {
+          "lexeme_id": "lex_template_003",
+          "form": "temala-vorin",
+          "conditions": "lexicalized compound",
+          "notes": "Stored as lexicalized/frozen, not productive inflection"
+        }
+      ]
+    },
+    "notes": [],
+    "tags": ["morphology", "generation_ready"],
+    "extensions": {}
+  },
+  "syntax": {
+    "constituent_order": {
+      "orders": [
+        {
+          "id": "ord_main_default",
+          "domain": "main_clause",
+          "pattern": "SOV",
+          "status": "default",
+          "condition": "neutral register",
+          "confidence": "medium",
+          "notes": "Template default only"
+        }
+      ],
+      "marked_orders": [
+        {
+          "id": "ord_marked_focus",
+          "domain": "main_clause",
+          "pattern": "OSV",
+          "status": "marked",
+          "condition": "contrastive focus",
+          "confidence": "low",
+          "notes": "Placeholder marked order"
+        }
+      ],
+      "conditions": ["Register and information structure may condition order."]
+    },
+    "argument_structure": {
+      "alignment_systems": [
+        {
+          "id": "align_001",
+          "type": "split_placeholder",
+          "conditioning": "aspect and animacy",
+          "notes": "Supports split alignment and fluid-S analyses"
+        }
+      ],
+      "case_systems": [
+        {"id": "case_001", "inventory": ["abs", "erg", "dat"], "status": "placeholder"}
+      ],
+      "agreement_domains": ["subject", "object", "switch_reference_controller"],
+      "valency_patterns": [
+        {"id": "valpat_001", "pattern": "A-P", "notes": "Transitive baseline placeholder"}
+      ],
+      "role_reference_systems": [
+        {"id": "rrs_001", "type": "switch_reference", "coding": "same_subject_vs_different_subject"}
+      ]
+    },
+    "clause_types": {
+      "main_clause_types": ["declarative", "interrogative", "imperative"],
+      "nonfinite_clause_types": ["converb", "participle", "infinitive_placeholder"],
+      "question_strategies": ["particle", "intonation", "interrogative_word"],
+      "negation_strategies": ["preverbal_particle", "auxiliary_negation_placeholder"],
+      "evidential_or_modality_interactions": [
+        "Evidential clitics may block some modality combinations (placeholder)."
+      ]
+    },
+    "subordination": {
+      "complementation": ["finite_with_complementizer", "nominalized_clause"],
+      "relativization": ["gap_strategy", "relative_particle_placeholder"],
+      "adverbial_subordination": ["converb", "subordinator_particle"],
+      "switch_reference": [
+        {"id": "sr_001", "distinction": ["same_subject", "different_subject"], "position": "clause_final"}
+      ],
+      "clause_chaining": [
+        {"id": "chain_001", "strategy": "medial_verbs", "notes": "Placeholder"}
+      ]
+    },
+    "information_structure": {
+      "topic_marking": ["topic_particle_placeholder"],
+      "focus_marking": ["focus_position_and_prosody"],
+      "dislocation": ["left_dislocation_placeholder"],
+      "register_sensitive_patterns": ["formal register discourages argument omission"],
+      "information_structure_overrides": [
+        {"id": "iso_001", "condition": "narrow focus", "effect": "override default constituent order"}
+      ]
+    },
+    "notes": [],
+    "tags": ["syntax", "placeholder"],
+    "extensions": {}
+  },
+  "semantics_pragmatics": {
+    "obligatory_categories": ["evidentiality_placeholder", "speaker_stance_placeholder"],
+    "evidentiality_interpretation": [
+      "Direct vs reported evidentials have discourse-level commitments (template note)."
+    ],
+    "tense_aspect_usage_notes": [
+      "Aspect choice may encode discourse prominence rather than strict chronology (placeholder)."
+    ],
+    "deixis_systems": [
+      {"id": "deix_001", "type": "three_term_distal_system_placeholder"}
+    ],
+    "speech_act_constraints": ["Some directives require specific register particles (placeholder)."],
+    "politeness_pragmatics": ["Honorific selection conditioned by social distance (placeholder)."],
+    "notes": ["This section captures meaning/pragmatics constraints not reducible to morphology/syntax."],
+    "tags": ["semantics", "pragmatics"],
+    "extensions": {}
+  },
+  "sociolinguistics": {
+    "registers": [
+      {
+        "id": "reg_default",
+        "name": "Default Register",
+        "scope": "general",
+        "features": ["neutral politeness", "full clause forms"],
+        "notes": "Template baseline"
+      },
+      {
+        "id": "reg_ritual",
+        "name": "Ritual Register",
+        "scope": "ceremonial",
+        "features": ["taboo replacement", "archaic morphology"],
+        "notes": "Placeholder for register-conditioned grammar"
+      }
+    ],
+    "dialects": [
+      {
+        "id": "dial_template_a",
+        "name": "Template Dialect A",
+        "relationship_to_standard": "coequal placeholder",
+        "differences": ["tone neutralization in unstressed syllables"],
+        "notes": "Illustrative only"
+      }
+    ],
+    "taboo_avoidance": {
+      "taboo_domains": ["ritual_animals", "kinship_terms_placeholder"],
+      "avoidance_strategies": ["lexical substitution", "metaphorical paraphrase"],
+      "replacement_patterns": [
+        {"id": "tab_001", "domain": "ritual_animals", "strategy": "fixed euphemism set"}
+      ],
+      "ritual_substitutions": [
+        {"id": "ritsub_001", "register_id": "reg_ritual", "notes": "Template substitution inventory"}
+      ]
+    },
+    "notes": [],
+    "tags": ["register", "dialect"],
+    "extensions": {}
+  },
+  "diachrony": {
+    "ancestry": {
+      "parent_language_id": "lang_parent_template",
+      "descent_type": "daughter_placeholder",
+      "chronological_stage": "early_daughter_placeholder",
+      "confidence": "low",
+      "contact_languages": ["lang_contact_template"],
+      "notes": "Template ancestry metadata"
+    },
+    "sound_changes": [
+      {
+        "id": "sc_001",
+        "rule": "*k > tʃ / _i",
+        "chronology": 1,
+        "scope": "lexicon_wide_placeholder",
+        "exceptions": ["lex_template_exception_001"],
+        "notes": "Ordered sound change placeholder"
+      }
+    ],
+    "analogical_changes": {
+      "analogical_changes": [
+        {"id": "an_001", "description": "plural leveling in high-frequency nouns", "confidence": "medium"}
+      ],
+      "morphological_reanalyses": [
+        {"id": "rean_001", "description": "former clitic reanalyzed as agreement suffix"}
+      ],
+      "paradigm_leveling": [
+        {"id": "level_001", "description": "TAM distinction collapsed in colloquial register"}
+      ]
+    },
+    "semantic_shifts": {
+      "semantic_shifts": [
+        {"id": "sem_001", "lexeme_id": "lex_template_001", "from": "material object", "to": "abstract token"}
+      ],
+      "lexical_replacements": [
+        {"id": "lexrep_001", "domain": "kinship", "new_lexeme_id": "lex_template_010"}
+      ],
+      "taboo_replacements": [
+        {"id": "tabrep_001", "domain": "ritual", "register_id": "reg_ritual"}
+      ]
+    },
+    "notes": [],
+    "tags": ["diachrony"],
+    "extensions": {}
+  },
+  "translation": {
+    "default_register_id": "reg_default",
+    "unknown_word_strategy": "fallback_to_paraphrase_then_borrowing_with_annotation",
+    "borrowing_vs_calque_policy": "prefer_calque_for_transparent_compounds; allow_borrowing_for_technical_terms",
+    "proper_name_policy": "preserve_source_form_unless_transliteration_required",
+    "tense_aspect_resolution_policy": "prioritize_aspectual_meaning_and_discourse_context",
+    "definiteness_policy": "map_by_discourse_status_not_word_for_word_article_transfer",
+    "argument_omission_policy": "allow_only_when_recoverable_and_register_appropriate",
+    "idiom_policy": "prefer_idiomatic_equivalents; annotate_literal_fallbacks",
+    "cultural_term_policy": "retain_with_gloss_if_no_natural_equivalent",
+    "english_to_language_mapping_notes": [
+      "English tense distinctions may map to aspect/evidential combinations.",
+      "English articles may map to optional or absent definiteness marking."
+    ],
+    "notes": "Starter translation policy hooks; refine per language stage."
+  },
+  "references": {
+    "feature_index": ["feat_number", "feat_person", "feat_tense", "feat_aspect"],
+    "construction_index": ["mc_001", "tpl_001", "nc_001", "inc_001"],
+    "register_index": ["reg_default", "reg_ritual"],
+    "lexical_class_index": ["lexclass_n_common", "lexclass_v_event", "lexclass_bound_form"],
+    "inflection_class_index": ["infl_n_placeholder", "infl_v_placeholder"],
+    "notes": "Reference index for quick ID lookup; avoid duplicating full analyses."
+  },
+  "notes": [
+    "Template scaffold only. Replace placeholders when instantiating a real language/stage."
+  ],
+  "tags": ["template", "canonical_model"],
+  "extensions": {}
+}
